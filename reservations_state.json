@@ -52,13 +52,6 @@
       "summary": "Reserved"
     }
   },
-  "airbnb_middle_unit": {
-    "1418fb94e984-63ec664d3665a678d194740b8791e084@airbnb.com": {
-      "end": "2026-11-28",
-      "start": "2026-11-25",
-      "summary": "Reserved"
-    }
-  },
   "vrbo_5_unit": {
     "b3807f3f-af27-4f6c-8699-14134d2acf10": {
       "end": "2026-12-26",
@@ -97,6 +90,11 @@
       "end": "2026-12-14",
       "start": "2026-12-11",
       "summary": "Reserved - Robyn"
+    },
+    "7b7c9f65-2860-4929-9fca-bfae0da1096f": {
+      "end": "2026-12-02",
+      "start": "2026-11-29",
+      "summary": "Reserved - Daniel"
     },
     "a938f3b1-4b37-4b51-848b-4c5c3709e205": {
       "end": "2026-11-29",
