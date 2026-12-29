@@ -1,5 +1,10 @@
 {
   "airbnb_7_unit": {
+    "1418fb94e984-0e097982bb8d1da3404dec156185244f@airbnb.com": {
+      "end": "2027-06-27",
+      "start": "2027-06-25",
+      "summary": "Reserved"
+    },
     "1418fb94e984-341b7c96dc9c68dae7fabc3bc9d052f7@airbnb.com": {
       "end": "2027-06-14",
       "start": "2027-06-11",
@@ -46,11 +51,6 @@
     }
   },
   "airbnb_front_unit": {
-    "1418fb94e984-3015db67dcf47d5966cc4923c342fa70@airbnb.com": {
-      "end": "2026-12-28",
-      "start": "2026-12-25",
-      "summary": "Reserved"
-    },
     "1418fb94e984-e9e683956b59b53d87908932b583738f@airbnb.com": {
       "end": "2027-01-04",
       "start": "2026-12-31",
